@@ -6,7 +6,7 @@
 <p align="center"><b>Tu camino de la HU a Xray</b></p>
 
 <p align="center">
-  <a href="https://github.com/barbaratap11/qamino.app/releases/latest"><img src="https://img.shields.io/badge/descargar-v1.1.0-C9A7EB?style=for-the-badge" alt="Descargar"></a>
+  <a href="https://github.com/barbaratap11/qamino.app/releases/latest"><img src="https://img.shields.io/badge/descargar-v1.1.1-C9A7EB?style=for-the-badge" alt="Descargar"></a>
   <img src="https://img.shields.io/badge/macOS%20·%20Windows%20·%20Linux-F7B6D2?style=for-the-badge" alt="Sistemas">
 </p>
 
